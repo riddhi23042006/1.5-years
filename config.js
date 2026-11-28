@@ -13,7 +13,7 @@ window.CONFIG = {
   subtitle: "a little dive, a few games, one very big heart",
 
   // Drop your mp3 in the /music folder and put the file name here
-  music: "music/Taylor Swift - Dress (Instrumental Without Backing Vocals).mp3",
+  music: "music/song.mp3",
 
   /* ---------- PAGE 2: WORDLE (all 5 letters) ---------- */
   wordle: [
