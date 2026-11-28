@@ -454,7 +454,7 @@ games[4] = (() => {
       grid.innerHTML = ''; first = null; lock = false; matched = 0; msg.innerHTML = '&nbsp;';
       shuffle([...C.match, ...C.match]).forEach(n => {
         const b = document.createElement('button'); b.className = 'card'; b.dataset.n = n; b.setAttribute('aria-label', 'shell');
-        b.innerHTML = `<div class="in"><div class="f">🐚</div><div class="b"><img src="photos/p${n}.jpg" alt="us"></div></div>`;
+        b.innerHTML = `<div class="in"><div class="f">🐚</div><div class="b"><img src="p${n}.jpg" alt="us"></div></div>`;
         b.addEventListener('click', () => {
           if (lock || b.classList.contains('open') || b.classList.contains('matched')) return;
           b.classList.add('open');
@@ -509,7 +509,7 @@ games[6] = (() => {
   function show() {
     pol.classList.remove('swap'); void pol.offsetWidth; pol.classList.add('swap');
     pol.style.setProperty('--tilt', (i % 2 ? 2.2 : -2.2) + 'deg');
-    img.src = `photos/p${G[i].n}.jpg`; cap.textContent = G[i].cap;
+    img.src = `p${G[i].n}.jpg`; cap.textContent = G[i].cap;
     $$('i', dots).forEach((d, k) => d.classList.toggle('on', k === i));
     if (i % 3 === 1) burstAt(pol, 10, .6);
     later(() => { i++; if (i >= G.length) { queueNext(2400, 'One last thing'); } else show(); }, 2800);
