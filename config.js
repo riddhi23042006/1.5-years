@@ -13,13 +13,13 @@ window.CONFIG = {
   subtitle: "a little dive, a few games, one very big heart",
 
   // Drop your mp3 in the /music folder and put the file name here
-  music: "music/cant-help-falling-in-love.mp3",
+  music: "music/Taylor Swift - Dress (Instrumental Without Backing Vocals).mp3",
 
   /* ---------- PAGE 2: WORDLE (all 5 letters) ---------- */
   wordle: [
     { word: "CUTIE", hint: "What you are, according to me. Obviously." },
     { word: "KANDA", hint: "Mumbai-speak for a very tearful vegetable." },
-    { word: "BUNNY", hint: "The ears I wore in our mirror selfie." },
+    { word: "BUNNY", hint: "The autistic to your sly." },
     { word: "DENGS", hint: "Your nickname, but make it short." },
     { word: "HORNY", hint: "Bonus round. You know what. Zero chill. (5 letters)" }
   ],
@@ -33,7 +33,7 @@ window.CONFIG = {
       { a: "ALOO",     r: 5, c: 3, dir: "D", clue: "What we say to each other that sounds like ILU." },
       { a: "TAMATAR",  r: 0, c: 5, dir: "D", clue: "Another thing we call each other. Red, round, silly." },
       { a: "KTM",      r: 4, c: 4, dir: "A", clue: "Your first girlfriend. Two wheels, zero feelings." },
-      { a: "USTAADI",  r: 1, c: 2, dir: "A", clue: "My favourite place, where we ate on your first Mumbai trip." },
+      { a: "USTAADI",  r: 1, c: 2, dir: "A", clue: "Cheese garlic naan with paneer makhani forever" },
       { a: "BIRYANI",  r: 0, c: 8, dir: "D", clue: "Your love language, served on a plate." },
       { a: "ILOVEYOU", r: 8, c: 1, dir: "A", clue: "The only three words (well, eight letters) that matter." }
     ]
@@ -76,16 +76,16 @@ window.CONFIG = {
   reasons: [
     "You laugh with your eyes closed, and the whole room softens.",
     "You hold me like I'm fragile and fireproof at the same time.",
-    "Biryani. Look, it's a love language. Yours.",
+    "The way you look at BIRYANI",
     "Your curls. That's it. That's the whole reason. (Okay it isn't, but still.)",
     "You made Mumbai feel small the day you came to meet me.",
     "You call me bubble and somehow everything feels lighter.",
     "Aloo. (You know.)",
     "You chose me while KTM is still technically your first girlfriend. Respect.",
-    "You wore the antlers for the mirror selfie. No questions asked.",
+    "You wore the antlers for halloweeen. No questions asked.",
     "You're my favourite person to be quiet with.",
     "You make the distance feel like a very long hug.",
-    "Tamatar. Still not sorry."
+    "Tamatar. Kanda."
   ],
 
   /* ---------- PAGE 7: PHOTO REEF (captions are yours to rewrite) ---------- */
@@ -105,10 +105,10 @@ window.CONFIG = {
   /* ---------- PAGE 8: THE FINAL NOTE (edit freely!) ---------- */
   noteTitle: "Happy 1.5 years, Shlok",
   note: [
-    "We met on 8th May at a Green Square party, in a crowd with no idea what it was about to turn into.",
-    "Since then you've been the soft place I land. You came to Mumbai, I dragged you to Ustaadi, we found the sea together, and somehow the distance between Mumbai and Bangalore started to feel like a very long hug.",
-    "You are my dengsu, my baby, my favourite aloo. You make me laugh until my eyes close, and you hold me like I'm something worth keeping.",
-    "Eighteen months and I'd still choose every single day with you. Like the song says, I can't help falling in love with you."
+    "When i laid eyes on you, 8th May, Green Square, the whole crowd felt blurry, only you in focus, I had no idea what it was about to turn into.",
+    "Since then you've been the soft place I land. We salways find our way backt oeach other and somehow the distance between Mumbai and Bangalore starts to feel like a milisecond whenever I see your face.",
+    "You are my dengsu, my baby, my favourite person. You make me laugh until MY TUMMY HURTS and you hold me like I'm something worth keeping.",
+    "Eighteen months and I'd still choose every single day with you. I can't help falling in love with you."
   ],
   signoff: "Forever yours, your bubsu"
 };
