@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1.5 Years Under the Sea</title>
+<meta name="theme-color" content="#020a1c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- the ocean -->
+<div id="sea" aria-hidden="true">
+  <div id="rays"></div>
+  <div id="jellies"></div>
+  <div id="stars"></div>
+  <div id="bubbles"></div>
+  <div id="reef"></div>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- chrome -->
+<nav id="dots" aria-label="progress"></nav>
+<button id="musicBtn" aria-label="Toggle music" title="Music on / off">&#9835;</button>
+<button id="nextPill" class="hidden"><span id="nextTxt">Diving deeper</span><i></i></button>
+
+<main id="stage">
+
+  <!-- 1. SURFACE -->
+  <section class="page" id="p-intro">
+    <div class="wrap center">
+      <p class="eyebrow" id="daysLine"></p>
+      <h1 id="introTitle"></h1>
+      <p class="lyric" id="introSub"></p>
+      <button class="btn big" id="enterBtn">Enter &#10022;</button>
+      <p class="tiny">best with sound on &#127911;</p>
+    </div>
+  </section>
+
+  <!-- 2. WORDLE -->
+  <section class="page" id="p-wordle">
+    <div class="wrap center">
+      <p class="eyebrow">Level 1 &middot; the shallows</p>
+      <h2>Shell-Wordle</h2>
+      <p class="hintline" id="wHint"></p>
+      <div id="wBoard" class="board"></div>
+      <p class="msg" id="wMsg">&nbsp;</p>
+      <div id="wKb" class="kb"></div>
+      <p class="tiny" id="wRound"></p>
+    </div>
+  </section>
+
+  <!-- 3. CROSSWORD -->
+  <section class="page" id="p-cross">
+    <div class="wrap center">
+      <p class="eyebrow">Level 2 &middot; the coral garden</p>
+      <h2>Mini Crossword</h2>
+      <p class="hintline">Words only we would know. Tap a square to start.</p>
+      <div id="cwGrid" class="cwgrid"></div>
+      <div class="cwtools">
+        <button class="btn small" id="cwLetter">Reveal letter</button>
+        <button class="btn small ghost" id="cwWord">Reveal word</button>
+      </div>
+      <p class="msg" id="cwMsg">&nbsp;</p>
+      <div class="clues">
+        <div><h4>Across</h4><ol id="cwAcross"></ol></div>
+        <div><h4>Down</h4><ol id="cwDown"></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. KRILLION -->
+  <section class="page" id="p-kril">
+    <div class="wrap center">
+      <p class="eyebrow">Level 3 &middot; the twilight zone</p>
+      <h2>Krillion <span class="ours">our edition</span></h2>
+      <p class="hintline">Rare answers sink you deeper. Only we know the rarest one.</p>
+      <div class="depth"><div class="depthbar"><b id="kBar"></b></div><span id="kDepth">0 m</span></div>
+      <p class="kq" id="kQ"></p>
+      <form id="kForm" autocomplete="off">
+        <input id="kInput" type="text" placeholder="type your answer" aria-label="answer" autocapitalize="none">
+        <button class="btn" type="submit">Dive</button>
+      </form>
+      <div class="tries" id="kTries"></div>
+      <p class="msg" id="kMsg">&nbsp;</p>
+      <ul class="ocean" id="kOcean"></ul>
+      <p class="tiny" id="kRound"></p>
+    </div>
+  </section>
+
+  <!-- 5. MEMORY MATCH -->
+  <section class="page" id="p-match">
+    <div class="wrap center">
+      <p class="eyebrow">Level 4 &middot; the sunken ship</p>
+      <h2>Pearl Match</h2>
+      <p class="hintline">Open the shells and find our matching memories.</p>
+      <div id="mGrid" class="mgrid"></div>
+      <p class="msg" id="mMsg">&nbsp;</p>
+    </div>
+  </section>
+
+  <!-- 6. BUBBLE POP -->
+  <section class="page" id="p-pop">
+    <div class="wrap center">
+      <p class="eyebrow">Level 5 &middot; bubble season</p>
+      <h2>Pop the bubbles, bubsu</h2>
+      <p class="hintline">Every bubble hides a reason I love you.</p>
+      <div id="popField" class="popfield"></div>
+      <div id="reasonCard" class="reason"><span>Pop one to begin &#10084;</span></div>
+      <p class="tiny" id="popCount"></p>
+    </div>
+  </section>
+
+  <!-- 7. PHOTO REEF -->
+  <section class="page" id="p-gal">
+    <div class="wrap center">
+      <p class="eyebrow">Level 6 &middot; the memory reef</p>
+      <h2>Our little reef</h2>
+      <div class="polaroid" id="polaroid"><img id="galImg" alt=""><p id="galCap"></p></div>
+      <div class="galdots" id="galDots"></div>
+    </div>
+  </section>
+
+  <!-- 8. THE DEEP / FINAL -->
+  <section class="page scroll" id="p-end">
+    <div class="wrap center">
+      <p class="eyebrow">The deepest part &middot; the treasure</p>
+      <h2 id="noteTitle"></h2>
+      <div class="note" id="noteBody"></div>
+      <p class="signoff" id="signoff"></p>
+      <div class="row">
+        <button class="btn" id="showerBtn">Shower me in hearts &#10084;</button>
+        <button class="btn ghost" id="backBtn">&#8592; Back to the surface</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<audio id="bgm" loop preload="auto"></audio>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
