@@ -3,16 +3,17 @@
    Change text, words, clues, captions and the final note here.
    (Keep the quotes and commas as they are.)
    ========================================================== */
+/* ==========================================================
+   EVERYTHING YOU MIGHT WANT TO EDIT LIVES IN THIS FILE.
+   ========================================================== */
 window.CONFIG = {
-  // Names that rotate through the cheers and toasts
   hisNames: ["Shlok", "Shlokii", "baby", "dengsu"],
   herName: "bubble",
 
-  startDate: "2025-06-05",         // the day it all became official
+  startDate: "2025-06-05",
   title: "1.5 years of you & me",
   subtitle: "a little dive, a few games, one very big heart",
 
-  // Drop your mp3 in the /music folder and put the file name here
   music: "song.mp3",
 
   /* ---------- PAGE 2: WORDLE (all 5 letters) ---------- */
